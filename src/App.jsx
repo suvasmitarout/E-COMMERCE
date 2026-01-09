@@ -25,8 +25,6 @@ function App() {
         <Route path="/order-confirmation" element={<Order order={order}/>}></Route>
         <Route path="/filter-data" element={<FilterData/>}></Route>
         <Route path="/product/:id" element={<ProductDetail/>}></Route>
-        
-
       </Routes>
       <Footer/>
     </BrowserRouter>
