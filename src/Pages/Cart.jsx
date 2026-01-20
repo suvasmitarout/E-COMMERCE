@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
-import emptyCart from "../assets/emptyCart.png";
+// import emptyCart from "../assets/emptyCart.png";
 import { FaTrashAlt } from 'react-icons/fa';
 import Modal from '../Components/Modal';
 import ChangeAddress from '../Components/ChangeAddress';
@@ -115,7 +115,7 @@ const Cart = () => {
        </div>
        :(
        <div className='flex justify-center'>
-         <img src={emptyCart} alt="" className='h-96'/>
+         <img src="/emptycart.png" alt="" className='h-96'/>
        </div>
     )}
     </div>
